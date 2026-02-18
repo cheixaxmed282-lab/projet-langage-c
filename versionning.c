@@ -16,7 +16,5 @@ for(i=0;i<n;i++){
    cpt++;
    }
 }
-moy=som/cpt;
-printf("la moyenne des nombres pairs est de:%f",moy);
 return 0;
 }
