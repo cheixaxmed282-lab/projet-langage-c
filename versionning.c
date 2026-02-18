@@ -15,6 +15,8 @@ for(i=0;i<n;i++){
       som=som+x;
       cpt++;
    }
-}
+
+   moy=som/cpt;
+   printf("la moyenne des nombres pairs est %d",moy);
 return 0;
 }
