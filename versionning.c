@@ -13,7 +13,7 @@ for(i=0;i<n;i++){
    }while(x>0);
    if(x%2==0){
       som=som+x;
-   cpt++;
+      cpt++;
    }
 }
 return 0;
